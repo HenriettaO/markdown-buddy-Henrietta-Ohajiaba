@@ -1,3 +1,5 @@
+**AI Assistance Declaration:** I used Microsoft Copilot for README documentation, Markdown formatting suggestions, and writing assistance. Prompts used: See AI_Appendix.md for the prompts and recorded AI responses. I verified outputs by running my R script in Posit Cloud, checking the Markdown preview in GitHub, and comparing my README structure with the tidyverse/dplyr repository. All final calculations were checked by me. I am responsible for the accuracy and originality of this work.
+
 # AI Assistance Appendix
 
 **Student:** Henrietta Ohajiaba  
