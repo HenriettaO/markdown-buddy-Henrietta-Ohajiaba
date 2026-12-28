@@ -18,4 +18,4 @@ One strength of AI is that it can suggest clear documentation quickly, but one w
 
 ## 3. What did you learn about verifying AI-generated documentation?
 
-I learned that AI-generated documentation should not be accepted without checking it. I tested my R script in Posit Cloud and confirmed that it calculated an average score of 85. I also used GitHub's preview feature to check the Markdown formatting. This helped me understand the importance of checking both the code and the documentation before submitting an assignment.
+I learned that AI-generated documentation should not be accepted without checking it. I tested my R script in Posit Cloud and confirmed that it calculated an average score of 85. I also checked the calculation myself by adding the four scores (70 + 80 + 90 + 100 = 340) and dividing the total by 4 to get 85. I also used GitHub's preview feature to check the Markdown formatting. This helped me understand the importance of checking both the code and the documentation before submitting an assignment.
