@@ -1,0 +1,17 @@
+# Reflection on AI-Assisted Markdown Documentation
+
+**Name:** Henrietta Ohajiaba
+**Course:** BDA400 - Data Science Tools and Techniques
+**Assignment:** Assignment 1 - Markdown Buddy
+
+## 1. How did AI help improve your README documentation?
+
+Microsoft Copilot helped me understand how to organize my README using clear headings, bullet points, and code examples. It also helped me explain the purpose of my R project in a simple way. I learned that AI suggestions are useful, but I still need to review the information to make sure it matches my project.
+
+## 2. What challenges did you experience when creating your documentation?
+
+One challenge I experienced was understanding how to organize the README and R Markdown files correctly. At first, I was confused about which steps to complete first. Working through the assignment step by step helped me understand how the files connect and why clear documentation is important.
+
+## 3. What did you learn about verifying AI-generated documentation?
+
+I learned that AI-generated documentation should not be accepted without checking it. I tested my R script in Posit Cloud and confirmed that it calculated an average score of 85. I also used GitHub's preview feature to check the Markdown formatting. This helped me understand the importance of checking both the code and the documentation before submitting an assignment.
