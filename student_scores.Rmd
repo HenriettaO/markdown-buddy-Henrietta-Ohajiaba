@@ -1,0 +1,67 @@
+---
+title: "Student Scores Analysis"
+author: "Henrietta Ohajiaba"
+date: "2026-12-27"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# Purpose
+
+This document explains the R script called student_scores.R.
+
+The script calculates the average of four synthetic student scores.
+It was created for BDA400 Assignment 1 to practice basic R analysis
+and learn how to document R code using R Markdown.
+
+## Inputs
+
+The script uses four synthetic student scores:
+
+- 70
+- 80
+- 90
+- 100
+
+No external dataset is required.
+
+## R Code
+
+The following code creates the scores, calculates the average,
+and displays the result.
+
+```{r student_scores}
+scores <- c(70, 80, 90, 100)
+average <- mean(scores)
+print(average)
+```
+
+## Outputs
+
+The script displays the average score.
+
+Expected output:
+
+```text
+[1] 85
+```
+
+## Dependencies
+
+This script uses base R functions.
+
+No additional R packages are required for the calculation.
+
+## Verification
+
+I ran the script in Posit Cloud and checked that the output was 85.
+
+## AI Assistance
+
+Microsoft Copilot was used to suggest the documentation structure
+and improve the Markdown formatting.
+
+The R code and output were reviewed in Posit Cloud.
