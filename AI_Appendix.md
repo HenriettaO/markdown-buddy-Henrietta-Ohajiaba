@@ -18,6 +18,7 @@ The AI helped me understand Markdown formatting, organize README sections, and d
 My project uses student_scores.R to calculate the average of four synthetic student scores.
 
 ## 2. AI Prompts and Responses
+The following section records the provided prompts and summarizes the AI guidance used while developing my documentation.
 
 ### Prompt 1: README Structure
 
@@ -175,7 +176,7 @@ These improvements help make the README clearer and more transparent.
 
 I reviewed the AI-generated documentation and tested my R script using Posit Cloud.
 
-I verified the calculation manually by adding the four student scores (70 + 80 + 90 + 100 = 340) and dividing the total by 4. My answer was 85, which matched the result produced by the R script in Posit Cloud.
+I verified the calculation manually by adding the four student scores (70 + 80 + 90 + 100 = 340) and dividing the total by 4 to get an average of 85. This matched the result produced by the R script in Posit Cloud.
 
 The script used four synthetic student scores:
 
@@ -215,7 +216,7 @@ I am responsible for the accuracy and originality of my submitted work.
 
 ## 6. Additional Verification
 
-The assignment also requires comparing the proposed README structure with a real GitHub repository.
+The README structure was compared with the tidyverse/dplyr GitHub repository. The comparison and findings are documented in Section 7 below.
 
 ## 7. README Comparison With a Real GitHub Repository
 
@@ -259,3 +260,69 @@ My README follows several documentation practices used
 in the tidyverse/dplyr repository.
 
 The structure is appropriate for my small R project.
+
+## 8. R Markdown Documentation: AI Prompts and Responses
+
+### Prompt 7: R Markdown Structure
+
+**Prompt:**
+
+Here's my R script description: The script student_scores.R uses four synthetic student scores (70, 80, 90, and 100). It calculates their average using the mean() function and displays the result using print(). Suggest Markdown formatting and code block examples.
+
+**Key AI Response:**
+
+The AI suggested organizing the R Markdown document into sections explaining the script's purpose, inputs, code, outputs, and dependencies.
+
+It also recommended using an R code chunk to display the script clearly.
+
+### Prompt 8: R Markdown Refinement
+
+**Prompt:**
+
+Add syntax highlighting and improve section organization (e.g., # Purpose, ## Inputs, ## Outputs).
+
+**Key AI Response:**
+
+The AI recommended using Markdown headings to organize the document.
+
+Suggested sections included:
+
+- Purpose
+- Inputs
+- R Code
+- Outputs
+- Dependencies
+- Verification
+- AI Assistance
+
+The AI also suggested using an R Markdown code chunk for syntax highlighting.
+
+### Prompt 9: R Markdown Validation
+
+**Prompt:**
+
+Is the Markdown consistent with RMarkdown best practices?
+
+**Key AI Response:**
+
+The R Markdown document follows several common formatting practices.
+
+It includes:
+
+- A YAML header with the document title, author, date, and output format.
+- Clear headings and sections.
+- An R code chunk containing the script.
+- A description of the expected output.
+- Documentation of dependencies and verification.
+
+The document should be knitted to HTML to confirm that the headings, code, and output render correctly.
+
+### Changes Made After AI Assistance
+
+I organized my R Markdown document using the suggested headings.
+
+I added the R script, described its inputs and outputs, and included information about the required software.
+
+I tested the script in Posit Cloud and confirmed that the average was 85.
+
+I also reviewed the document using the Knit feature.
