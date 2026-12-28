@@ -14,6 +14,8 @@ Microsoft Copilot helped me understand how to organize my README using clear hea
 
 One challenge I experienced was understanding how to organize the README and R Markdown files correctly. At first, I was confused about which steps to complete first. Working through the assignment step by step helped me understand how the files connect and why clear documentation is important.
 
+One strength of AI is that it can suggest clear documentation quickly, but one weakness is that its suggestions may not always match the project requirements, so they need to be reviewed carefully.
+
 ## 3. What did you learn about verifying AI-generated documentation?
 
 I learned that AI-generated documentation should not be accepted without checking it. I tested my R script in Posit Cloud and confirmed that it calculated an average score of 85. I also used GitHub's preview feature to check the Markdown formatting. This helped me understand the importance of checking both the code and the documentation before submitting an assignment.
