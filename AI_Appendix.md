@@ -212,3 +212,46 @@ I am responsible for the accuracy and originality of my submitted work.
 ## 6. Additional Verification
 
 The assignment also requires comparing the proposed README structure with a real GitHub repository.
+
+## 7. README Comparison With a Real GitHub Repository
+
+### Repository Reviewed
+
+Repository: tidyverse/dplyr
+
+URL: https://github.com/tidyverse/dplyr
+
+### Comparison
+
+I compared my README with the README from the tidyverse/dplyr
+GitHub repository.
+
+The dplyr README includes a project overview, installation
+instructions, usage examples, and code blocks.
+
+My README also includes a project overview, installation
+instructions, example R code, and expected output.
+
+Both READMEs use Markdown headings and organized sections
+to explain their projects.
+
+One difference is that dplyr provides more detailed usage
+examples because it is a larger software project.
+
+My README focuses on a simple R script that calculates
+the average of four synthetic student scores.
+
+### What I Learned
+
+This comparison helped me understand that a good README
+should clearly explain what a project does and how to use it.
+
+I also learned that including code examples and installation
+instructions makes documentation easier to understand.
+
+### Verification Result
+
+My README follows several documentation practices used
+in the tidyverse/dplyr repository.
+
+The structure is appropriate for my small R project.
