@@ -175,6 +175,8 @@ These improvements help make the README clearer and more transparent.
 
 I reviewed the AI-generated documentation and tested my R script using Posit Cloud.
 
+I verified the calculation manually by adding the four student scores (70 + 80 + 90 + 100 = 340) and dividing the total by 4. My answer was 85, which matched the result produced by the R script in Posit Cloud.
+
 The script used four synthetic student scores:
 
 - 70
